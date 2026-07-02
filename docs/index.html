@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+<template id="__bundler_thumbnail" data-bg-color="#f6f8ff">
+  <svg viewBox="0 0 1200 800" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="tg" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#4A6EF0"/>
+        <stop offset="0.55" stop-color="#2FB6C4"/>
+        <stop offset="1" stop-color="#7FC24A"/>
+      </linearGradient>
+    </defs>
+    <rect x="470" y="290" width="260" height="260" rx="64" fill="url(#tg)"/>
+    <text x="600" y="470" font-family="Fredoka, Arial, sans-serif" font-size="180" font-weight="600" fill="#ffffff" text-anchor="middle">T</text>
+  </svg>
+</template>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&amp;family=Mulish:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{font-family:'Mulish',system-ui,sans-serif;color:#16192B;background:#fff;-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;}
+  ::selection{background:#dbe3ff}
+  a{color:inherit}
+  input,select,button{font-family:inherit}
+  @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+</style>
+</helmet>
+
+<div style="font-family:'Mulish',sans-serif;color:#16192B;overflow-x:hidden;">
+
+  <!-- ===== NAV ===== -->
+  <header style="position:sticky;top:0;z-index:50;background:rgba(255,255,255,.86);backdrop-filter:blur(12px);border-bottom:1px solid #eef0f6;">
+    <nav style="max-width:1200px;margin:0 auto;padding:14px 32px;display:flex;align-items:center;gap:32px;">
+      <div style="display:flex;align-items:center;gap:9px;margin-right:auto;">
+        <div style="width:34px;height:34px;border-radius:10px;background:linear-gradient(135deg,#4A6EF0,#2FB6C4 55%,#7FC24A);display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Fredoka';font-weight:600;font-size:20px;">T</div>
+        <span style="font-family:'Fredoka';font-weight:600;font-size:22px;letter-spacing:-.3px;">Teachy<span style="font-size:11px;vertical-align:super;color:#8B92A3;">®</span></span>
+      </div>
+      <div style="display:flex;align-items:center;gap:28px;font-weight:600;font-size:15px;color:#3A4152;">
+        <a href="#" style="text-decoration:none;">Ecossistema</a>
+        <a href="#" style="text-decoration:none;">Studio: Material Didático</a>
+        <a href="#" style="text-decoration:none;display:flex;align-items:center;gap:5px;">Soluções <span style="font-size:11px;color:#8B92A3;">▾</span></a>
+      </div>
+      <div style="display:flex;align-items:center;gap:14px;">
+        <span style="display:flex;align-items:center;gap:6px;font-weight:600;font-size:14px;color:#3A4152;"><span style="font-size:15px;">🇧🇷</span> PT <span style="font-size:10px;color:#8B92A3;">▾</span></span>
+        <a href="#" style="text-decoration:none;font-weight:700;font-size:14px;padding:9px 16px;border-radius:11px;border:1.5px solid #e2e5ee;color:#2b3244;">Falar com Especialista</a>
+        <a href="#waitlist" style="text-decoration:none;font-weight:700;font-size:14px;padding:10px 20px;border-radius:11px;background:#4A6EF0;color:#fff;">Entrar</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ===== HERO ===== -->
+  <section style="position:relative;background:linear-gradient(180deg,#ffffff 0%,#f6f8ff 100%);padding:64px 32px 0;overflow:hidden;">
+    <div style="max-width:940px;margin:0 auto;text-align:center;">
+      <div style="display:inline-flex;align-items:center;gap:8px;background:#fff4de;border:1px solid #ffe6ad;color:#9a6b0a;font-weight:700;font-size:14px;padding:8px 16px;border-radius:999px;margin-bottom:28px;">
+        <span style="width:8px;height:8px;border-radius:50%;background:#f0b429;box-shadow:0 0 0 3px #f9e0a3;"></span>
+        Novo no ecossistema Teachy · Em breve
+      </div>
+      <h1 style="font-family:'Fredoka';font-weight:600;font-size:64px;line-height:1.05;letter-spacing:-1.2px;margin:0 auto 24px;max-width:820px;">O primeiro sistema de gestão escolar com <span style="background: linear-gradient(95deg, rgb(74, 110, 240), rgb(47, 182, 196) 55%, rgb(127, 194, 74)) text; color: transparent;">IA nativa</span></h1>
+      <p style="font-size:20px;line-height:1.55;color:#545B6E;max-width:660px;margin:0 auto 34px;">A mesma Teachy que milhões de professores já usam, agora completa também na <strong style="color: rgb(43, 50, 68); font-weight: 800;">secretaria</strong>, na <strong style="color: rgb(43, 50, 68); font-weight: 800;">gestão escolar</strong> e no <strong style="color: rgb(43, 50, 68); font-weight: 800;">financeiro</strong>. .</p>
+      <div style="display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;margin-bottom:56px;">
+        <a href="#waitlist" style="text-decoration:none;font-weight:700;font-size:17px;padding:16px 34px;border-radius:999px;background:#4A6EF0;color:#fff;box-shadow:0 12px 28px rgba(74,110,240,.34);">Entrar na lista de espera</a>
+        <span style="color:#8B92A3;font-weight:600;font-size:15px;">Gratuito · Sem compromisso</span>
+      </div>
+    </div>
+
+    <!-- hero product mock: Perfil 360 -->
+    <div style="max-width:1120px;margin:0 auto;transform:translateY(6px);">
+      <div style="background:#fff;border:1px solid #e8ebf3;border-radius:16px 16px 0 0;box-shadow:0 -1px 0 #fff,0 30px 70px -30px rgba(30,40,90,.28);overflow:hidden;">
+        <div style="display:flex;align-items:center;gap:8px;padding:13px 16px;border-bottom:1px solid #f0f2f8;">
+          <span style="width:11px;height:11px;border-radius:50%;background:#ff5f57;"></span>
+          <span style="width:11px;height:11px;border-radius:50%;background:#febc2e;"></span>
+          <span style="width:11px;height:11px;border-radius:50%;background:#28c840;"></span>
+          <div style="margin-left:14px;flex:1;max-width:420px;height:26px;border-radius:7px;background:#f4f6fb;display:flex;align-items:center;padding:0 12px;color:#9aa2b4;font-size:12px;">Buscar por tópicos, materiais…</div>
+        </div>
+        <div style="display:flex;min-height:360px;">
+          <!-- sidebar -->
+          <aside style="width:190px;border-right:1px solid #f0f2f8;padding:14px 12px;flex-shrink:0;background:#fcfdff;">
+            <div style="display:flex;align-items:center;gap:8px;padding:6px 8px;border-radius:9px;background:#fff;border:1px solid #eef0f6;margin-bottom:14px;">
+              <div style="width:26px;height:26px;border-radius:7px;background:#ff5f57;"></div>
+              <div><div style="font-weight:800;font-size:12px;">Colégio IMP</div><div style="font-size:10px;color:#9aa2b4;">Administrador</div></div>
+            </div>
+            <div style="display:flex;flex-direction:column;gap:2px;font-size:12.5px;color:#6b7285;font-weight:600;">
+              <div style="padding:7px 9px;border-radius:8px;">Início</div>
+              <div style="padding:7px 9px;border-radius:8px;">Turmas</div>
+              <div style="padding:7px 9px;border-radius:8px;">Calendário</div>
+              <div style="padding:7px 9px;border-radius:8px;">Planejamentos</div>
+              <div style="padding:7px 9px;border-radius:8px;background:#eef2ff;color:#4A6EF0;">Pessoas</div>
+              <div style="padding:7px 9px;border-radius:8px;">Financeiro</div>
+              <div style="padding:7px 9px;border-radius:8px;">Personalizações</div>
+            </div>
+          </aside>
+          <!-- content -->
+          <div style="flex:1;padding:20px 22px;">
+            <div style="font-size:12px;color:#9aa2b4;font-weight:600;margin-bottom:14px;">Pessoas <span style="color:#c9cfdb;">›</span> Alunos <span style="color:#c9cfdb;">›</span> <span style="color:#4A6EF0;">Jonas Silva</span></div>
+            <div style="display:flex;align-items:center;gap:12px;margin-bottom:20px;">
+              <div style="width:46px;height:46px;border-radius:50%;background:#dbe3ff;color:#4A6EF0;display:flex;align-items:center;justify-content:center;font-weight:800;">JS</div>
+              <div><div style="font-weight:800;font-size:17px;display:flex;align-items:center;gap:8px;">Jonas Silva <span style="font-size:11px;font-weight:700;color:#1f9e8f;background:#e7f6f3;padding:2px 8px;border-radius:999px;">● Ativo</span></div><div style="font-size:12px;color:#9aa2b4;">9º ano B · Ensino Fundamental II · Matrícula 2024-1001</div></div>
+              <div style="margin-left:auto;font-size:12px;font-weight:700;color:#4A6EF0;border:1.5px solid #dfe6ff;padding:7px 12px;border-radius:9px;">＋ Criar PDI</div>
+            </div>
+            <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:16px;">
+              <div style="border:1px solid #eef0f6;border-radius:12px;padding:14px;">
+                <div style="font-size:11px;color:#9aa2b4;font-weight:700;margin-bottom:8px;">Desempenho médio</div>
+                <div style="font-family:'Fredoka';font-size:28px;font-weight:600;">78%</div>
+                <div style="font-size:11px;color:#1f9e8f;font-weight:700;margin-top:4px;">↑ +4 pts vs. turma</div>
+              </div>
+              <div style="border:1px solid #eef0f6;border-radius:12px;padding:14px;display:flex;align-items:center;gap:12px;">
+                <div style="width:52px;height:52px;border-radius:50%;background:conic-gradient(#2FB3A3 0 62%,#f0b429 62% 88%,#ff5f57 88% 100%);flex-shrink:0;"></div>
+                <div style="font-size:10.5px;color:#6b7285;line-height:1.7;"><div>● Em dia 62%</div><div>● Atenção 26%</div><div>● Em risco 12%</div></div>
+              </div>
+              <div style="border:1px solid #eef0f6;border-radius:12px;padding:14px;">
+                <div style="font-size:11px;color:#9aa2b4;font-weight:700;margin-bottom:8px;">Participação</div>
+                <div style="font-family:'Fredoka';font-size:28px;font-weight:600;">85%</div>
+                <div style="font-size:11px;color:#1f9e8f;font-weight:700;margin-top:4px;">↑ +7 pts · 42 de 48</div>
+              </div>
+            </div>
+            <div style="font-weight:800;font-size:13px;margin-bottom:10px;">Como está o desempenho por disciplina?</div>
+            <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;">
+              <div style="border:1px solid #eef0f6;border-radius:10px;padding:11px;"><div style="font-size:11px;color:#9aa2b4;font-weight:700;">Matemática</div><div style="font-family:'Fredoka';font-size:19px;font-weight:600;margin:3px 0;">82%</div><div style="height:5px;border-radius:3px;background:#2FB3A3;"></div></div>
+              <div style="border:1px solid #eef0f6;border-radius:10px;padding:11px;"><div style="font-size:11px;color:#9aa2b4;font-weight:700;">Português</div><div style="font-family:'Fredoka';font-size:19px;font-weight:600;margin:3px 0;">68%</div><div style="height:5px;border-radius:3px;background:#f0b429;"></div></div>
+              <div style="border:1px solid #eef0f6;border-radius:10px;padding:11px;"><div style="font-size:11px;color:#9aa2b4;font-weight:700;">História</div><div style="font-family:'Fredoka';font-size:19px;font-weight:600;margin:3px 0;">90%</div><div style="height:5px;border-radius:3px;background:#2FB3A3;"></div></div>
+              <div style="border:1px solid #eef0f6;border-radius:10px;padding:11px;"><div style="font-size:11px;color:#9aa2b4;font-weight:700;">Ciências</div><div style="font-family:'Fredoka';font-size:19px;font-weight:600;margin:3px 0;">58%</div><div style="height:5px;border-radius:3px;background:#ff5f57;"></div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== SOCIAL PROOF (P0-1) ===== -->
+  <section style="background:#fff;padding:72px 32px 64px;border-bottom:1px solid #f2f4fa;">
+    <div style="max-width:1080px;margin:0 auto;text-align:center;">
+      <div style="font-family:'Fredoka';font-weight:600;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:#2FB3A3;margin-bottom:16px;">Quem confia na Teachy</div>
+      <p style="font-size:23px;line-height:1.5;color:#2b3244;max-width:760px;margin:0 auto 44px;font-weight:600;">O ERP faz parte do ecossistema Teachy:&nbsp;<span style="color: rgb(74, 110, 240);">usado por 2.500 escolas</span>, criado por professores e baseado na BNCC.</p>
+
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:44px;">
+        <div style="background:#f7f9ff;border:1px solid #eef1fb;border-radius:18px;padding:26px 18px;">
+          <div style="font-family:'Fredoka';font-weight:600;font-size:34px;line-height:1;color:#4A6EF0;">6 milhões</div>
+          <div style="font-size:14px;color:#6b7285;font-weight:600;margin-top:8px;">de professores usando a plataforma</div>
+        </div>
+        <div style="background:#f7f9ff;border:1px solid #eef1fb;border-radius:18px;padding:26px 18px;">
+          <div style="font-family:'Fredoka';font-weight:600;font-size:34px;line-height:1;color:#2FB3A3;">{{ escolasStat }}</div>
+          <div style="font-size:14px;color:#6b7285;font-weight:600;margin-top:8px;">escolas&nbsp; integradas no ecossistema Teachy</div>
+        </div>
+        <div style="background:#f7f9ff;border:1px solid #eef1fb;border-radius:18px;padding:26px 18px;">
+          <div style="font-family:'Fredoka';font-weight:600;font-size:23px;line-height:1.1;color:#16192B;margin-top:4px;">Criado por<br>professores</div>
+          <div style="font-size:14px;color:#6b7285;font-weight:600;margin-top:10px;">para a realidade da escola brasileira</div>
+        </div>
+        <div style="background:#f7f9ff;border:1px solid #eef1fb;border-radius:18px;padding:26px 18px;">
+          <div style="font-family:'Fredoka';font-weight:600;font-size:23px;line-height:1.1;color:#16192B;margin-top:4px;">Nascido em<br>Stanford</div>
+          <div style="font-size:14px;color:#6b7285;font-weight:600;margin-top:10px;">pesquisa em IA aplicada à educação</div>
+        </div>
+      </div>
+
+      <!-- logo row (placeholders) -->
+      <div style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;margin-bottom:16px;">
+        <span style="font-size:12px;font-weight:700;color:#9aa2b4;letter-spacing:.5px;">REDES E ESCOLAS QUE JÁ USAM A TEACHY</span>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:center;gap:16px;flex-wrap:wrap;">
+        <div style="width:132px;height:44px;border-radius:10px;background:repeating-linear-gradient(45deg,#f2f4fa,#f2f4fa 7px,#eef0f6 7px,#eef0f6 14px);display:flex;align-items:center;justify-content:center;font-family:ui-monospace,monospace;font-size:10px;color:#aab1c1;">logo rede</div>
+        <div style="width:132px;height:44px;border-radius:10px;background:repeating-linear-gradient(45deg,#f2f4fa,#f2f4fa 7px,#eef0f6 7px,#eef0f6 14px);display:flex;align-items:center;justify-content:center;font-family:ui-monospace,monospace;font-size:10px;color:#aab1c1;">logo escola</div>
+        <div style="width:132px;height:44px;border-radius:10px;background:repeating-linear-gradient(45deg,#f2f4fa,#f2f4fa 7px,#eef0f6 7px,#eef0f6 14px);display:flex;align-items:center;justify-content:center;font-family:ui-monospace,monospace;font-size:10px;color:#aab1c1;">logo rede</div>
+        <div style="width:132px;height:44px;border-radius:10px;background:repeating-linear-gradient(45deg,#f2f4fa,#f2f4fa 7px,#eef0f6 7px,#eef0f6 14px);display:flex;align-items:center;justify-content:center;font-family:ui-monospace,monospace;font-size:10px;color:#aab1c1;">logo escola</div>
+        <div style="width:132px;height:44px;border-radius:10px;background:repeating-linear-gradient(45deg,#f2f4fa,#f2f4fa 7px,#eef0f6 7px,#eef0f6 14px);display:flex;align-items:center;justify-content:center;font-family:ui-monospace,monospace;font-size:10px;color:#aab1c1;">logo rede</div>
+        <div style="display:flex;align-items:center;padding:0 14px;height:44px;border-radius:10px;background:#e7f6f3;color:#1f9e8f;font-weight:800;font-size:13px;">Alinhado à BNCC</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== ECOSYSTEM JOURNEY (P0-2 / P1-9) ===== -->
+  <section style="background:#f6f8ff;padding:76px 32px;">
+    <div style="max-width:1000px;margin:0 auto;text-align:center;">
+      <div style="font-family:'Fredoka';font-weight:600;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:#4A6EF0;margin-bottom:14px;">A evolução natural da Teachy</div>
+      <h2 style="font-family:'Fredoka';font-weight:600;font-size:38px;line-height:1.12;letter-spacing:-.6px;margin:0 auto 18px;max-width:720px;">Sua gestão escolar completa, agora em um lugar só</h2>
+      <p style="font-size:18px;line-height:1.55;color:#545B6E;max-width:680px;margin:0 auto 46px;">Ensinar, aprender, acompanhar, avaliar e orientar sempre foram a missão da Teachy. O ERP é a peça que faltava para <strong style="color: rgb(43, 50, 68);">orientar a escola inteira. </strong><span style="color: rgb(43, 50, 68);">Agora você encontra</span>&nbsp;secretaria, gestão e financeiro no mesmo lugar.</p>
+
+      <div style="display:flex;align-items:stretch;justify-content:center;gap:0;flex-wrap:wrap;">
+        <div style="display:flex;flex-direction:column;align-items:center;gap:8px;padding:0 6px;">
+          <div style="width:70px;height:70px;border-radius:18px;background:#fff;border:1px solid #e6eafc;display:flex;align-items:center;justify-content:center;font-family:'Fredoka';font-size:15px;font-weight:600;color:#6b7285;">✎</div>
+          <span style="font-weight:700;font-size:13.5px;color:#545B6E;">Ensinar</span>
+        </div>
+        <div style="display:flex;align-items:center;color:#c2cbe8;font-size:20px;padding-top:24px;">→</div>
+        <div style="display:flex;flex-direction:column;align-items:center;gap:8px;padding:0 6px;">
+          <div style="width:70px;height:70px;border-radius:18px;background:#fff;border:1px solid #e6eafc;display:flex;align-items:center;justify-content:center;font-family:'Fredoka';font-size:22px;color:#6b7285;">◎</div>
+          <span style="font-weight:700;font-size:13.5px;color:#545B6E;">Aprender</span>
+        </div>
+        <div style="display:flex;align-items:center;color:#c2cbe8;font-size:20px;padding-top:24px;">→</div>
+        <div style="display:flex;flex-direction:column;align-items:center;gap:8px;padding:0 6px;">
+          <div style="width:70px;height:70px;border-radius:18px;background:#fff;border:1px solid #e6eafc;display:flex;align-items:center;justify-content:center;font-family:'Fredoka';font-size:22px;color:#6b7285;">⌾</div>
+          <span style="font-weight:700;font-size:13.5px;color:#545B6E;">Acompanhar</span>
+        </div>
+        <div style="display:flex;align-items:center;color:#c2cbe8;font-size:20px;padding-top:24px;">→</div>
+        <div style="display:flex;flex-direction:column;align-items:center;gap:8px;padding:0 6px;">
+          <div style="width:70px;height:70px;border-radius:18px;background:#fff;border:1px solid #e6eafc;display:flex;align-items:center;justify-content:center;font-family:'Fredoka';font-size:22px;color:#6b7285;">✓</div>
+          <span style="font-weight:700;font-size:13.5px;color:#545B6E;">Avaliar</span>
+        </div>
+        <div style="display:flex;align-items:center;color:#c2cbe8;font-size:20px;padding-top:24px;">→</div>
+        <div style="display:flex;flex-direction:column;align-items:center;gap:8px;padding:0 6px;">
+          <div style="width:70px;height:70px;border-radius:18px;background:#fff;border:1px solid #e6eafc;display:flex;align-items:center;justify-content:center;font-family:'Fredoka';font-size:22px;color:#6b7285;">✦</div>
+          <span style="font-weight:700;font-size:13.5px;color:#545B6E;">Orientar</span>
+        </div>
+        <div style="display:flex;align-items:center;color:#4A6EF0;font-size:22px;font-weight:800;padding-top:22px;padding-left:4px;padding-right:4px;">+</div>
+        <div style="display:flex;flex-direction:column;align-items:center;gap:8px;padding:0 6px;">
+          <div style="width:78px;height:78px;border-radius:20px;background:linear-gradient(135deg,#4A6EF0,#2FB6C4 55%,#7FC24A);display:flex;align-items:center;justify-content:center;font-family:'Fredoka';font-size:17px;font-weight:600;color:#fff;box-shadow:0 14px 30px -8px rgba(74,110,240,.5);margin-top:-4px;">ERP</div>
+          <span style="font-weight:800;font-size:13.5px;color:#4A6EF0;">Novo</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FEATURE CARDS ===== -->
+  <section style="background:#fff;padding:76px 32px;">
+    <div style="max-width:1160px;margin:0 auto;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;">
+      <div style="border:1px solid #eef0f6;border-radius:20px;padding:28px 24px;">
+        <div style="width:48px;height:48px;border-radius:13px;background:#eef2ff;display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:18px;">⚡</div>
+        <h3 style="font-family:'Fredoka';font-weight:600;font-size:20px;margin:0 0 10px;letter-spacing:-.2px;">Tudo em um só lugar</h3>
+        <p style="font-size:15px;line-height:1.55;color:#6b7285;margin:0;">Pedagógico, secretaria e financeiro no mesmo sistema. Você não precisa mais de&nbsp;dezenas de ferramentas.&nbsp;</p>
+      </div>
+      <div style="border:1px solid #eef0f6;border-radius:20px;padding:28px 24px;">
+        <div style="width:48px;height:48px;border-radius:13px;background:#e7f6f3;display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:18px;">✦</div>
+        <h3 style="font-family:'Fredoka';font-weight:600;font-size:20px;margin:0 0 10px;letter-spacing:-.2px;">IA nativa da Teachy</h3>
+        <p style="font-size:15px;line-height:1.55;color:#6b7285;margin:0;">A mesma IA que os professores já usam, agora também na gestão da escola.</p>
+      </div>
+      <div style="border:1px solid #eef0f6;border-radius:20px;padding:28px 24px;">
+        <div style="width:48px;height:48px;border-radius:13px;background:#fff4de;display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:18px;">🔗</div>
+        <h3 style="font-family:'Fredoka';font-weight:600;font-size:20px;margin:0 0 10px;letter-spacing:-.2px;">Integra com seu ERP atual</h3>
+        <p style="font-size:15px;line-height:1.55;color:#6b7285;margin:0;">Conecte TOTVS, ActiveSoft ou Sofia e traga seus dados sem retrabalho.</p>
+      </div>
+      <div style="border:1px solid #eef0f6;border-radius:20px;padding:28px 24px;">
+        <div style="width:48px;height:48px;border-radius:13px;background:#fde9ec;display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:18px;">🛟</div>
+        <h3 style="font-family:'Fredoka';font-weight:600;font-size:20px;margin:0 0 10px;letter-spacing:-.2px;">Self-service de verdade</h3>
+        <p style="font-size:15px;line-height:1.55;color:#6b7285;margin:0;">Configure segmentos, notas, calendário e marca sem depender de suporte técnico.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== DEEP DIVES ===== -->
+  <section style="background:#fff;padding:24px 32px 40px;">
+    <div style="max-width:1000px;margin:0 auto 64px;text-align:center;">
+      <div style="font-family:'Fredoka';font-weight:600;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;color:#4A6EF0;margin-bottom:14px;">Um sistema, toda a escola</div>
+      <h2 style="font-family:'Fredoka';font-weight:600;font-size:42px;line-height:1.1;letter-spacing:-.8px;margin:0 auto;max-width:640px;">Do ensalamento ao boletim, do financeiro à matrícula</h2>
+    </div>
+
+    <div style="max-width:1120px;margin:0 auto;display:flex;flex-direction:column;gap:96px;">
+
+      <!-- Turmas + horários -->
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;">
+        <div>
+          <div style="font-family:'Fredoka';font-weight:600;font-size:12.5px;letter-spacing:1.3px;text-transform:uppercase;color:#2FB3A3;margin-bottom:14px;">Turmas, ensalamento e horários</div>
+          <h3 style="font-family:'Fredoka';font-weight:600;font-size:31px;line-height:1.14;letter-spacing:-.5px;margin:0 0 16px;">Monte turmas e grades em minutos, com ajuda da IA</h3>
+          <p style="font-size:16px;line-height:1.6;color:#6b7285;margin:0 0 18px;">Distribua alunos por performance, histórico ou ordem e ajuste como quiser. Importe o ensalamento direto do seu sistema atual.</p>
+          <div style="display:flex;align-items:flex-start;gap:10px;background:linear-gradient(90deg,#eef2ff,#e7f6f3);border:1px solid #e0e7ff;border-radius:12px;padding:12px 14px;margin-bottom:20px;">
+            <span style="flex-shrink:0;display:inline-flex;align-items:center;gap:5px;background:#fff;border:1px solid #dfe6ff;color:#4A6EF0;font-weight:800;font-size:11px;padding:3px 9px;border-radius:999px;">✦ IA</span>
+            <span style="font-size:14.5px;line-height:1.5;color:#2b3244;font-weight:600;">A IA monta o ensalamento e as grades de aula de todas as turmas, respeitando a disponibilidade de cada professor.&nbsp;</span>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:11px;">
+            <div style="display:flex;align-items:center;gap:11px;font-size:15px;color:#3a4152;font-weight:600;"><span style="width:22px;height:22px;border-radius:50%;background:#e7f6f3;color:#1f9e8f;display:inline-flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;">✓</span> Criação automática por critérios</div>
+            <div style="display:flex;align-items:center;gap:11px;font-size:15px;color:#3a4152;font-weight:600;"><span style="width:22px;height:22px;border-radius:50%;background:#e7f6f3;color:#1f9e8f;display:inline-flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;">✓</span> Grade de aulas gerada pela IA por disponibilidade</div>
+            <div style="display:flex;align-items:center;gap:11px;font-size:15px;color:#3a4152;font-weight:600;"><span style="width:22px;height:22px;border-radius:50%;background:#e7f6f3;color:#1f9e8f;display:inline-flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;">✓</span> Integração com TOTVS, ActiveSoft e Sofia</div>
+          </div>
+        </div>
+        <div style="background:#fcfdff;border:1px solid #e8ebf3;border-radius:14px;box-shadow:0 24px 50px -28px rgba(30,40,90,.3);overflow:hidden;">
+          <div style="display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:1px solid #f0f2f8;"><span style="width:9px;height:9px;border-radius:50%;background:#ff5f57;"></span><span style="width:9px;height:9px;border-radius:50%;background:#febc2e;"></span><span style="width:9px;height:9px;border-radius:50%;background:#28c840;"></span></div>
+          <div style="padding:18px;">
+            <div style="font-weight:800;font-size:14px;margin-bottom:4px;">Turmas</div>
+            <div style="font-size:11px;color:#9aa2b4;margin-bottom:16px;">Seus alunos estão cadastrados — agora organize-os em turmas.</div>
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:12px;">
+              <div style="border:1px solid #eef0f6;border-radius:11px;padding:13px;"><div style="font-size:12px;font-weight:800;margin-bottom:6px;">Criar por critérios</div><div style="font-size:10.5px;color:#9aa2b4;line-height:1.5;margin-bottom:11px;">Distribui por performance e histórico.</div><div style="background:#4A6EF0;color:#fff;font-size:11px;font-weight:700;text-align:center;padding:8px;border-radius:8px;">✦ Usar criação automática</div></div>
+              <div style="border:1px solid #eef0f6;border-radius:11px;padding:13px;"><div style="font-size:12px;font-weight:800;margin-bottom:6px;">Criar manualmente</div><div style="font-size:10.5px;color:#9aa2b4;line-height:1.5;margin-bottom:11px;">Defina série, turno e alunos.</div><div style="border:1px solid #dfe6ff;color:#4A6EF0;font-size:11px;font-weight:700;text-align:center;padding:8px;border-radius:8px;">Criar manualmente</div></div>
+            </div>
+            <div style="border:1px solid #eef0f6;border-radius:11px;padding:12px;display:flex;align-items:center;gap:10px;"><div style="width:28px;height:28px;border-radius:8px;background:#fff4de;display:flex;align-items:center;justify-content:center;">🔗</div><div><div style="font-size:11.5px;font-weight:800;">Configurar integração com ERP</div><div style="font-size:10px;color:#9aa2b4;">Importe ensalamento do TOTVS, ActiveSoft ou Sofia.</div></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Pessoas 360 -->
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;">
+        <div style="order:2;background:#fcfdff;border:1px solid #e8ebf3;border-radius:14px;box-shadow:0 24px 50px -28px rgba(30,40,90,.3);overflow:hidden;">
+          <div style="display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:1px solid #f0f2f8;"><span style="width:9px;height:9px;border-radius:50%;background:#ff5f57;"></span><span style="width:9px;height:9px;border-radius:50%;background:#febc2e;"></span><span style="width:9px;height:9px;border-radius:50%;background:#28c840;"></span></div>
+          <div style="padding:18px;">
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:16px;"><div style="width:38px;height:38px;border-radius:50%;background:#dbe3ff;color:#4A6EF0;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:13px;">JS</div><div><div style="font-weight:800;font-size:14px;">Jonas Silva</div><div style="font-size:10px;color:#9aa2b4;">9º ano B · Matrícula 2024-1001</div></div><div style="margin-left:auto;font-size:10px;font-weight:700;color:#1f9e8f;background:#e7f6f3;padding:3px 9px;border-radius:999px;">● Ativo</div></div>
+            <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:9px;margin-bottom:12px;">
+              <div style="border:1px solid #eef0f6;border-radius:10px;padding:11px;"><div style="font-size:9.5px;color:#9aa2b4;font-weight:700;">Desempenho</div><div style="font-family:'Fredoka';font-size:20px;font-weight:600;">78%</div></div>
+              <div style="border:1px solid #eef0f6;border-radius:10px;padding:11px;"><div style="font-size:9.5px;color:#9aa2b4;font-weight:700;">Frequência</div><div style="font-family:'Fredoka';font-size:20px;font-weight:600;">94%</div></div>
+              <div style="border:1px solid #eef0f6;border-radius:10px;padding:11px;"><div style="font-size:9.5px;color:#9aa2b4;font-weight:700;">Participação</div><div style="font-family:'Fredoka';font-size:20px;font-weight:600;">85%</div></div>
+            </div>
+            <div style="border:1px solid #dfe6ff;background:#f7f9ff;border-radius:10px;padding:12px;"><div style="font-size:10px;font-weight:800;color:#4A6EF0;margin-bottom:4px;">✦ Sugestão de PDI pela IA</div><div style="font-size:10.5px;color:#6b7285;line-height:1.5;">Reforço em Ciências e leitura dirigida — baseado no histórico e nas evidências de aprendizagem.</div></div>
+          </div>
+        </div>
+        <div style="order:1;">
+          <div style="font-family:'Fredoka';font-weight:600;font-size:12.5px;letter-spacing:1.3px;text-transform:uppercase;color:#2FB3A3;margin-bottom:14px;">Pessoas · Perfil 360º</div>
+          <h3 style="font-family:'Fredoka';font-weight:600;font-size:31px;line-height:1.14;letter-spacing:-.5px;margin:0 0 16px;">Cada aluno em um perfil completo e vivo</h3>
+          <p style="font-size:16px;line-height:1.6;color:#6b7285;margin:0 0 18px;">Desempenho por disciplina, frequência, evidências de aprendizagem e habilidades da BNCC: tudo reunido para decisões pedagógicas mais rápidas.</p>
+          <div style="display:flex;align-items:flex-start;gap:10px;background:linear-gradient(90deg,#eef2ff,#e7f6f3);border:1px solid #e0e7ff;border-radius:12px;padding:12px 14px;margin-bottom:20px;">
+            <span style="flex-shrink:0;display:inline-flex;align-items:center;gap:5px;background:#fff;border:1px solid #dfe6ff;color:#4A6EF0;font-weight:800;font-size:11px;padding:3px 9px;border-radius:999px;">✦ IA</span>
+            <span style="font-size:14.5px;line-height:1.5;color:#2b3244;font-weight:600;">A IA sugere o PDI do aluno a partir do histórico e das evidências de aprendizagem.</span>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:11px;">
+            <div style="display:flex;align-items:center;gap:11px;font-size:15px;color:#3a4152;font-weight:600;"><span style="width:22px;height:22px;border-radius:50%;background:#e7f6f3;color:#1f9e8f;display:inline-flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;">✓</span> Desempenho vs. média da turma</div>
+            <div style="display:flex;align-items:center;gap:11px;font-size:15px;color:#3a4152;font-weight:600;"><span style="width:22px;height:22px;border-radius:50%;background:#e7f6f3;color:#1f9e8f;display:inline-flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;">✓</span> Frequência, notas e documentos do aluno</div>
+            <div style="display:flex;align-items:center;gap:11px;font-size:15px;color:#3a4152;font-weight:600;"><span style="width:22px;height:22px;border-radius:50%;background:#e7f6f3;color:#1f9e8f;display:inline-flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;">✓</span> Criação de PDI em poucos cliques</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Notas e boletim -->
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;">
+        <div>
+          <div style="font-family:'Fredoka';font-weight:600;font-size:12.5px;letter-spacing:1.3px;text-transform:uppercase;color:#2FB3A3;margin-bottom:14px;">Notas e boletim</div>
+          <h3 style="font-family:'Fredoka';font-weight:600;font-size:31px;line-height:1.14;letter-spacing:-.5px;margin:0 0 16px;">Boletins e frequência sem planilhas soltas</h3>
+          <p style="font-size:16px;line-height:1.6;color:#6b7285;margin:0 0 18px;">Médias, aprovações e recuperações por série e turma em uma tela. Exporte boletins no modelo da sua escola com um clique.</p>
+          <div style="display:flex;align-items:flex-start;gap:10px;background:linear-gradient(90deg,#eef2ff,#e7f6f3);border:1px solid #e0e7ff;border-radius:12px;padding:12px 14px;margin-bottom:20px;">
+            <span style="flex-shrink:0;display:inline-flex;align-items:center;gap:5px;background:#fff;border:1px solid #dfe6ff;color:#4A6EF0;font-weight:800;font-size:11px;padding:3px 9px;border-radius:999px;">✦ IA</span>
+            <span style="font-size:14.5px;line-height:1.5;color:#2b3244;font-weight:600;">A IA sinaliza quedas de desempenho antes do conselho de classe. Você tem tempo de agir e apoiar o aluno em tempo real.</span>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:11px;">
+            <div style="display:flex;align-items:center;gap:11px;font-size:15px;color:#3a4152;font-weight:600;"><span style="width:22px;height:22px;border-radius:50%;background:#e7f6f3;color:#1f9e8f;display:inline-flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;">✓</span> Médias e status por turma em tempo real</div>
+            <div style="display:flex;align-items:center;gap:11px;font-size:15px;color:#3a4152;font-weight:600;"><span style="width:22px;height:22px;border-radius:50%;background:#e7f6f3;color:#1f9e8f;display:inline-flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;">✓</span> Exportação de boletins personalizados</div>
+            <div style="display:flex;align-items:center;gap:11px;font-size:15px;color:#3a4152;font-weight:600;"><span style="width:22px;height:22px;border-radius:50%;background:#e7f6f3;color:#1f9e8f;display:inline-flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;">✓</span> Controle de frequência integrado</div>
+          </div>
+        </div>
+        <div style="background:#fcfdff;border:1px solid #e8ebf3;border-radius:14px;box-shadow:0 24px 50px -28px rgba(30,40,90,.3);overflow:hidden;">
+          <div style="display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:1px solid #f0f2f8;"><span style="width:9px;height:9px;border-radius:50%;background:#ff5f57;"></span><span style="width:9px;height:9px;border-radius:50%;background:#febc2e;"></span><span style="width:9px;height:9px;border-radius:50%;background:#28c840;"></span></div>
+          <div style="padding:18px;">
+            <div style="display:flex;align-items:center;margin-bottom:14px;"><div style="font-weight:800;font-size:14px;">Registros</div><div style="margin-left:auto;font-size:10px;font-weight:700;color:#4A6EF0;border:1px solid #dfe6ff;padding:4px 9px;border-radius:7px;">↓ Exportar boletins</div></div>
+            <div style="display:flex;flex-direction:column;gap:8px;">
+              <div style="display:flex;align-items:center;justify-content:space-between;border:1px solid #eef0f6;border-radius:9px;padding:11px 13px;"><div><div style="font-size:12px;font-weight:800;">6º ano A</div><div style="font-size:9.5px;color:#1f9e8f;font-weight:700;">28 aprovados · 2 recuperação</div></div><div style="font-family:'Fredoka';font-size:18px;font-weight:600;color:#2FB3A3;">7,4</div></div>
+              <div style="display:flex;align-items:center;justify-content:space-between;border:1px solid #eef0f6;border-radius:9px;padding:11px 13px;"><div><div style="font-size:12px;font-weight:800;">7º ano B</div><div style="font-size:9.5px;color:#a9790c;font-weight:700;">25 aprovados · 4 recuperação</div></div><div style="font-family:'Fredoka';font-size:18px;font-weight:600;color:#f0b429;">7,2</div></div>
+              <div style="display:flex;align-items:center;justify-content:space-between;border:1px solid #ffe0e2;background:#fff7f7;border-radius:9px;padding:11px 13px;"><div><div style="font-size:12px;font-weight:800;">8º ano C</div><div style="font-size:9.5px;color:#d54b52;font-weight:700;">✦ IA: queda de média — revisar</div></div><div style="font-family:'Fredoka';font-size:18px;font-weight:600;color:#ff5f57;">5,8</div></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Financeiro -->
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;">
+        <div style="order:2;background:#fcfdff;border:1px solid #e8ebf3;border-radius:14px;box-shadow:0 24px 50px -28px rgba(30,40,90,.3);overflow:hidden;">
+          <div style="display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:1px solid #f0f2f8;"><span style="width:9px;height:9px;border-radius:50%;background:#ff5f57;"></span><span style="width:9px;height:9px;border-radius:50%;background:#febc2e;"></span><span style="width:9px;height:9px;border-radius:50%;background:#28c840;"></span></div>
+          <div style="padding:18px;">
+            <div style="display:flex;align-items:center;margin-bottom:14px;"><div style="font-weight:800;font-size:14px;">Fluxo de caixa</div><div style="margin-left:auto;font-size:10px;color:#9aa2b4;font-weight:700;">Próximos 30 dias ▾</div></div>
+            <div style="display:flex;align-items:flex-end;gap:9px;height:96px;margin-bottom:16px;">
+              <div style="flex:1;height:78%;background:#4A6EF0;border-radius:6px 6px 0 0;"></div>
+              <div style="flex:1;height:44%;background:#c3d0fb;border-radius:6px 6px 0 0;"></div>
+              <div style="flex:1;height:58%;background:#c3d0fb;border-radius:6px 6px 0 0;"></div>
+              <div style="flex:1;height:88%;background:#4A6EF0;border-radius:6px 6px 0 0;"></div>
+              <div style="flex:1;height:40%;background:#c3d0fb;border-radius:6px 6px 0 0;"></div>
+              <div style="flex:1;height:52%;background:#c3d0fb;border-radius:6px 6px 0 0;"></div>
+            </div>
+            <div style="border:1px solid #ffe6ad;background:#fffbf0;border-radius:10px;padding:12px;display:flex;gap:9px;"><span style="color:#f0b429;">⚠</span><div style="font-size:10.5px;color:#6b7285;line-height:1.5;"><strong style="color:#a9790c;">✦ Alerta de inadimplência:</strong> 3 famílias há mais de 60 dias — aja antes de virar problema.</div></div>
+          </div>
+        </div>
+        <div style="order:1;">
+          <div style="font-family:'Fredoka';font-weight:600;font-size:12.5px;letter-spacing:1.3px;text-transform:uppercase;color:#2FB3A3;margin-bottom:14px;">Financeiro</div>
+          <h3 style="font-family:'Fredoka';font-weight:600;font-size:31px;line-height:1.14;letter-spacing:-.5px;margin:0 0 16px;">Saúde financeira da escola, sempre à vista</h3>
+          <p style="font-size:16px;line-height:1.6;color:#6b7285;margin:0 0 18px;">Fluxo de caixa, inadimplência e cobranças em um painel, com insights que apontam onde agir antes que vire problema.</p>
+          <div style="display:flex;align-items:flex-start;gap:10px;background:linear-gradient(90deg,#eef2ff,#e7f6f3);border:1px solid #e0e7ff;border-radius:12px;padding:12px 14px;margin-bottom:20px;">
+            <span style="flex-shrink:0;display:inline-flex;align-items:center;gap:5px;background:#fff;border:1px solid #dfe6ff;color:#4A6EF0;font-weight:800;font-size:11px;padding:3px 9px;border-radius:999px;">✦ IA</span>
+            <span style="font-size:14.5px;line-height:1.5;color:#2b3244;font-weight:600;">Alertas inteligentes de inadimplência apontam onde agir antes de virar problema.</span>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:11px;">
+            <div style="display:flex;align-items:center;gap:11px;font-size:15px;color:#3a4152;font-weight:600;"><span style="width:22px;height:22px;border-radius:50%;background:#e7f6f3;color:#1f9e8f;display:inline-flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;">✓</span> Fluxo de caixa e vencimentos previstos</div>
+            <div style="display:flex;align-items:center;gap:11px;font-size:15px;color:#3a4152;font-weight:600;"><span style="width:22px;height:22px;border-radius:50%;background:#e7f6f3;color:#1f9e8f;display:inline-flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;">✓</span> Alertas inteligentes de inadimplência</div>
+            <div style="display:flex;align-items:center;gap:11px;font-size:15px;color:#3a4152;font-weight:600;"><span style="width:22px;height:22px;border-radius:50%;background:#e7f6f3;color:#1f9e8f;display:inline-flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;">✓</span> Cobranças e matrícula conectadas ao CRM</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Secretaria / Responsáveis -->
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;">
+        <div>
+          <div style="font-family:'Fredoka';font-weight:600;font-size:12.5px;letter-spacing:1.3px;text-transform:uppercase;color:#2FB3A3;margin-bottom:14px;">Secretaria · Responsáveis e matrícula</div>
+          <h3 style="font-family:'Fredoka';font-weight:600;font-size:31px;line-height:1.14;letter-spacing:-.5px;margin:0 0 16px;">Famílias conectadas, matrícula sem complicação</h3>
+          <p style="font-size:16px;line-height:1.6;color:#6b7285;margin:0 0 18px;">Vínculos, permissões e dados de pagamento de cada responsável organizados. A matrícula gera o link financeiro por e-mail e WhatsApp automaticamente.</p>
+          <div style="display:flex;align-items:flex-start;gap:10px;background:linear-gradient(90deg,#eef2ff,#e7f6f3);border:1px solid #e0e7ff;border-radius:12px;padding:12px 14px;margin-bottom:20px;">
+            <span style="flex-shrink:0;display:inline-flex;align-items:center;gap:5px;background:#fff;border:1px solid #dfe6ff;color:#4A6EF0;font-weight:800;font-size:11px;padding:3px 9px;border-radius:999px;">✦ IA</span>
+            <span style="font-size:14.5px;line-height:1.5;color:#2b3244;font-weight:600;">Documentos e históricos gerados automaticamente, prontos no modelo da sua escola.</span>
+          </div>
+          <div style="display:flex;flex-direction:column;gap:11px;">
+            <div style="display:flex;align-items:center;gap:11px;font-size:15px;color:#3a4152;font-weight:600;"><span style="width:22px;height:22px;border-radius:50%;background:#e7f6f3;color:#1f9e8f;display:inline-flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;">✓</span> Responsáveis vinculados e autorizações</div>
+            <div style="display:flex;align-items:center;gap:11px;font-size:15px;color:#3a4152;font-weight:600;"><span style="width:22px;height:22px;border-radius:50%;background:#e7f6f3;color:#1f9e8f;display:inline-flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;">✓</span> Dados e histórico de pagamento por família</div>
+            <div style="display:flex;align-items:center;gap:11px;font-size:15px;color:#3a4152;font-weight:600;"></div>
+          </div>
+        </div>
+        <div style="background:#fcfdff;border:1px solid #e8ebf3;border-radius:14px;box-shadow:0 24px 50px -28px rgba(30,40,90,.3);overflow:hidden;">
+          <div style="display:flex;align-items:center;gap:7px;padding:11px 14px;border-bottom:1px solid #f0f2f8;"><span style="width:9px;height:9px;border-radius:50%;background:#ff5f57;"></span><span style="width:9px;height:9px;border-radius:50%;background:#febc2e;"></span><span style="width:9px;height:9px;border-radius:50%;background:#28c840;"></span></div>
+          <div style="padding:18px;">
+            <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px;"><div style="width:36px;height:36px;border-radius:50%;background:#e7f6f3;color:#1f9e8f;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:12px;">SR</div><div><div style="font-weight:800;font-size:13px;">Sandra Ribeiro</div><div style="font-size:10px;color:#9aa2b4;">Responsável · 2 alunos vinculados</div></div></div>
+            <div style="display:flex;flex-direction:column;gap:8px;margin-bottom:12px;">
+              <div style="display:flex;align-items:center;gap:9px;border:1px solid #eef0f6;border-radius:9px;padding:10px 12px;"><div style="width:26px;height:26px;border-radius:50%;background:#dbe3ff;color:#4A6EF0;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:800;">AB</div><div style="font-size:11.5px;font-weight:700;">Ana Beatriz Ribeiro</div><div style="margin-left:auto;font-size:9px;font-weight:700;color:#1f9e8f;background:#e7f6f3;padding:3px 8px;border-radius:999px;">Financeiro</div></div>
+              <div style="display:flex;align-items:center;gap:9px;border:1px solid #eef0f6;border-radius:9px;padding:10px 12px;"><div style="width:26px;height:26px;border-radius:50%;background:#dbe3ff;color:#4A6EF0;display:flex;align-items:center;justify-content:center;font-size:10px;font-weight:800;">MR</div><div style="font-size:11.5px;font-weight:700;">Marcos Ribeiro Jr.</div><div style="margin-left:auto;font-size:9px;font-weight:700;color:#a9790c;background:#fff4de;padding:3px 8px;border-radius:999px;">Pedagógico</div></div>
+            </div>
+            <div style="border:1px solid #dfe6ff;background:#f7f9ff;border-radius:9px;padding:11px;display:flex;align-items:center;gap:9px;"><span>📄</span><div style="font-size:10.5px;color:#6b7285;"><strong style="color:#4A6EF0;">✦ Histórico gerado</strong> no modelo da escola — pronto para envio.</div></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== NETWORK / MULTI-UNIT (P0-4) ===== -->
+  <section style="background:linear-gradient(135deg,#1c2440,#2a3566 60%,#3a3f7a);padding:84px 32px;color:#fff;">
+    <div style="max-width:1120px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;">
+      <div>
+        <div style="font-family:'Fredoka';font-weight:600;font-size:12.5px;letter-spacing:1.3px;text-transform:uppercase;color:#8fb0ff;margin-bottom:16px;">Para redes e mantenedoras</div>
+        <h2 style="font-family:'Fredoka';font-weight:600;font-size:44px;line-height:1.08;letter-spacing:-.8px;margin:0 0 18px;">Uma rede, uma visão.</h2>
+        <p style="font-size:18px;line-height:1.6;color:#c3cae8;margin:0 0 30px;max-width:480px;">Gestão consolidada de todas as unidades, com comparação entre escolas e perfil de administrador de rede.</p>
+        <div style="display:flex;flex-direction:column;gap:14px;margin-bottom:34px;">
+          <div style="display:flex;align-items:center;gap:12px;font-size:16px;font-weight:600;"><span style="width:24px;height:24px;border-radius:50%;background:rgba(143,176,255,.2);color:#8fb0ff;display:inline-flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;">✓</span> Visão consolidada da rede</div>
+          <div style="display:flex;align-items:center;gap:12px;font-size:16px;font-weight:600;"><span style="width:24px;height:24px;border-radius:50%;background:rgba(143,176,255,.2);color:#8fb0ff;display:inline-flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;">✓</span> Comparação entre unidades</div>
+          <div style="display:flex;align-items:center;gap:12px;font-size:16px;font-weight:600;"><span style="width:24px;height:24px;border-radius:50%;background:rgba(143,176,255,.2);color:#8fb0ff;display:inline-flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;">✓</span> Rollout unidade por unidade</div>
+        </div>
+        <a href="#waitlist" style="display:inline-block;text-decoration:none;font-weight:700;font-size:16px;padding:15px 30px;border-radius:999px;background:#fff;color:#1c2440;">Falar com especialista</a>
+      </div>
+      <div style="background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:16px;padding:22px;backdrop-filter:blur(6px);">
+        <div style="font-size:12px;color:#8fb0ff;font-weight:800;letter-spacing:.5px;margin-bottom:16px;">PAINEL DA REDE · 4 UNIDADES</div>
+        <div style="display:flex;flex-direction:column;gap:10px;">
+          <div style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border-radius:11px;padding:13px 15px;"><div style="font-weight:800;font-size:14px;flex:1;">Unidade Centro</div><div style="text-align:right;"><div style="font-family:'Fredoka';font-size:18px;font-weight:600;color:#7fdccf;">82%</div><div style="font-size:9px;color:#a7b0d4;">desempenho</div></div><div style="width:70px;height:6px;border-radius:3px;background:rgba(255,255,255,.15);overflow:hidden;"><div style="width:82%;height:100%;background:#7fdccf;"></div></div></div>
+          <div style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border-radius:11px;padding:13px 15px;"><div style="font-weight:800;font-size:14px;flex:1;">Unidade Sul</div><div style="text-align:right;"><div style="font-family:'Fredoka';font-size:18px;font-weight:600;color:#ffd27f;">74%</div><div style="font-size:9px;color:#a7b0d4;">desempenho</div></div><div style="width:70px;height:6px;border-radius:3px;background:rgba(255,255,255,.15);overflow:hidden;"><div style="width:74%;height:100%;background:#ffd27f;"></div></div></div>
+          <div style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border-radius:11px;padding:13px 15px;"><div style="font-weight:800;font-size:14px;flex:1;">Unidade Norte</div><div style="text-align:right;"><div style="font-family:'Fredoka';font-size:18px;font-weight:600;color:#7fdccf;">88%</div><div style="font-size:9px;color:#a7b0d4;">desempenho</div></div><div style="width:70px;height:6px;border-radius:3px;background:rgba(255,255,255,.15);overflow:hidden;"><div style="width:88%;height:100%;background:#7fdccf;"></div></div></div>
+          <div style="display:flex;align-items:center;gap:12px;background:rgba(255,255,255,.05);border-radius:11px;padding:13px 15px;"><div style="font-weight:800;font-size:14px;flex:1;">Unidade Leste</div><div style="text-align:right;"><div style="font-family:'Fredoka';font-size:18px;font-weight:600;color:#ff9fa4;">69%</div><div style="font-size:9px;color:#a7b0d4;">desempenho</div></div><div style="width:70px;height:6px;border-radius:3px;background:rgba(255,255,255,.15);overflow:hidden;"><div style="width:69%;height:100%;background:#ff9fa4;"></div></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== MIGRATION & SECURITY (P0-3) ===== -->
+  <section style="background:#fff;padding:84px 32px;">
+    <div style="max-width:1120px;margin:0 auto;">
+      <div style="text-align:center;margin-bottom:52px;">
+        <div style="font-family:'Fredoka';font-weight:600;font-size:12.5px;letter-spacing:1.3px;text-transform:uppercase;color:#4A6EF0;margin-bottom:14px;">Migração, segurança e confiança</div>
+        <h2 style="font-family:'Fredoka';font-weight:600;font-size:38px;line-height:1.12;letter-spacing:-.6px;margin:0 auto;max-width:640px;">Trocar de sistema sem risco para a sua operação</h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-bottom:34px;">
+        <div style="border:1px solid #eef0f6;border-radius:20px;padding:30px 26px;">
+          <div style="width:50px;height:50px;border-radius:14px;background:#eef2ff;display:flex;align-items:center;justify-content:center;font-size:23px;margin-bottom:20px;">🔄</div>
+          <h3 style="font-family:'Fredoka';font-weight:600;font-size:20px;margin:0 0 12px;">Migração sem retrabalho</h3>
+          <p style="font-size:15px;line-height:1.6;color:#6b7285;margin:0;">Traga notas, histórico e financeiro do seu sistema atual. Integração com TOTVS, ActiveSoft, Sofia e mais. Sua migração acompanhada de perto pelo time Teachy.</p>
+        </div>
+        <div style="border:1px solid #eef0f6;border-radius:20px;padding:30px 26px;">
+          <div style="width:50px;height:50px;border-radius:14px;background:#e7f6f3;display:flex;align-items:center;justify-content:center;font-size:23px;margin-bottom:20px;">🔒</div>
+          <h3 style="font-family:'Fredoka';font-weight:600;font-size:20px;margin:0 0 12px;">LGPD e dados protegidos</h3>
+          <p style="font-size:15px;line-height:1.6;color:#6b7285;margin:0;">Dados de alunos e famílias tratados conforme a LGPD, com controle de acesso por perfil.</p>
+        </div>
+        <div style="border:1px solid #eef0f6;border-radius:20px;padding:30px 26px;">
+          <div style="width:50px;height:50px;border-radius:14px;background:#fff4de;display:flex;align-items:center;justify-content:center;font-size:23px;margin-bottom:20px;">⚡</div>
+          <h3 style="font-family:'Fredoka';font-weight:600;font-size:20px;margin:0 0 12px;">Sem downtime</h3>
+          <p style="font-size:15px;line-height:1.6;color:#6b7285;margin:0;">Sua escola continua operando durante toda a transição.</p>
+        </div>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:wrap;">
+        <div style="display:flex;align-items:center;gap:8px;background:#f7f9ff;border:1px solid #eef1fb;border-radius:999px;padding:9px 18px;font-weight:700;font-size:14px;color:#3a4152;"><span style="color:#1f9e8f;">✓</span> LGPD</div>
+        <div style="display:flex;align-items:center;gap:8px;background:#f7f9ff;border:1px solid #eef1fb;border-radius:999px;padding:9px 18px;font-weight:700;font-size:14px;color:#3a4152;"><span style="color:#1f9e8f;">✓</span> Controle por perfil</div>
+        <div style="display:flex;align-items:center;gap:8px;background:#f7f9ff;border:1px solid #eef1fb;border-radius:999px;padding:9px 18px;font-weight:700;font-size:14px;color:#3a4152;"><span style="color:#1f9e8f;">✓</span> Hospedagem segura</div>
+      </div>
+      <p style="text-align:center;font-size:12px;color:#aab1c1;margin:22px auto 0;max-width:560px;">Claims de segurança sujeitos a confirmação com os times de infraestrutura e jurídico antes da publicação.</p>
+    </div>
+  </section>
+
+  <!-- ===== FINAL CTA / WAITLIST (P1-5 scarcity) ===== -->
+  <section id="waitlist" style="background:linear-gradient(180deg,#f6f8ff,#eef2fe);padding:84px 32px;">
+    <div style="max-width:1080px;margin:0 auto;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;">
+      <div>
+        <div style="display:inline-flex;align-items:center;gap:8px;background:#fff4de;border:1px solid #ffe6ad;color:#9a6b0a;font-weight:700;font-size:13px;padding:7px 14px;border-radius:999px;margin-bottom:22px;">🚀 Em breve · Primeiras {{ spotsTotal }} escolas</div>
+        <h2 style="font-family:'Fredoka';font-weight:600;font-size:42px;line-height:1.08;letter-spacing:-.8px;margin:0 0 18px;">Venha construir conosco</h2>
+        <p style="font-size:17px;line-height:1.6;color:#545B6E;margin:0 0 26px;max-width:460px;">O ERP da Teachy chega em breve. Entre na lista de espera. Condições especiais de lançamento.</p>
+
+        <!-- scarcity counter -->
+        <div style="background:#fff;border:1px solid #e6eafc;border-radius:16px;padding:20px 22px;margin-bottom:26px;max-width:440px;">
+          <div style="display:flex;align-items:baseline;justify-content:space-between;margin-bottom:10px;">
+            <span style="font-weight:700;font-size:14px;color:#3a4152;">Primeiras {{ spotsTotal }} escolas · condições especiais</span>
+          </div>
+          <div style="height:10px;border-radius:999px;background:#eef0f6;overflow:hidden;margin-bottom:10px;"><div style="{{ progressBarStyle }}"></div></div>
+          <div style="display:flex;align-items:center;justify-content:space-between;font-size:13px;">
+            <span style="font-weight:800;color:#4A6EF0;">{{ spotsFilled }} escolas já reservaram</span>
+            <span style="font-weight:800;color:#1f9e8f;">{{ spotsLeft }} vagas restantes</span>
+          </div>
+        </div>
+
+        <div style="display:flex;flex-direction:column;gap:12px;">
+          <div style="display:flex;align-items:center;gap:11px;font-size:15px;color:#3a4152;font-weight:600;"><span style="width:22px;height:22px;border-radius:50%;background:#eef2ff;color:#4A6EF0;display:inline-flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;">💙</span> Acesso antecipado ao produto</div>
+          <div style="display:flex;align-items:center;gap:11px;font-size:15px;color:#3a4152;font-weight:600;"><span style="width:22px;height:22px;border-radius:50%;background:#eef2ff;color:#4A6EF0;display:inline-flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;">🎯</span> Onboarding acompanhado pelo time Teachy</div>
+          <div style="display:flex;align-items:center;gap:11px;font-size:15px;color:#3a4152;font-weight:600;"><span style="width:22px;height:22px;border-radius:50%;background:#eef2ff;color:#4A6EF0;display:inline-flex;align-items:center;justify-content:center;font-size:12px;flex-shrink:0;">💬</span> Espaço para influenciar o que construímos</div>
+        </div>
+      </div>
+
+      <!-- form card -->
+      <div style="background:#fff;border:1px solid #e6eafc;border-radius:22px;padding:32px;box-shadow:0 30px 60px -30px rgba(30,40,90,.3);">
+        <sc-if value="{{ wlNotSent }}" hint-placeholder-val="{{ true }}">
+          <div>
+            <h3 style="font-family:'Fredoka';font-weight:600;font-size:24px;margin:0 0 6px;">Entre na lista de espera</h3>
+            <p style="font-size:14px;color:#8B92A3;margin:0 0 22px;line-height:1.5;">Seja uma das primeiras escolas a usar o ERP da Teachy. Sem custo para entrar na lista.</p>
+            <form onSubmit="{{ onWlSubmit }}" style="display:flex;flex-direction:column;gap:16px;">
+              <div>
+                <label style="display:block;font-weight:700;font-size:13px;color:#3a4152;margin-bottom:7px;">Nome completo *</label>
+                <input required="" value="{{ wlNome }}" onChange="{{ onWlNome }}" placeholder="Seu nome" style="width:100%;padding:13px 15px;border:1.5px solid #e6eafc;border-radius:11px;font-size:15px;background:#fafbff;outline:none;">
+              </div>
+              <div>
+                <label style="display:block;font-weight:700;font-size:13px;color:#3a4152;margin-bottom:7px;">E-mail *</label>
+                <input required="" type="email" value="{{ wlEmail }}" onChange="{{ onWlEmail }}" placeholder="voce@escola.com.br" style="width:100%;padding:13px 15px;border:1.5px solid #e6eafc;border-radius:11px;font-size:15px;background:#fafbff;outline:none;">
+              </div>
+              <div>
+                <label style="display:block;font-weight:700;font-size:13px;color:#3a4152;margin-bottom:7px;">Nome da escola *</label>
+                <input required="" value="{{ wlEscola }}" onChange="{{ onWlEscola }}" placeholder="Busque pelo nome da escola" style="width:100%;padding:13px 15px;border:1.5px solid #e6eafc;border-radius:11px;font-size:15px;background:#fafbff;outline:none;">
+              </div>
+              <button type="submit" style="margin-top:6px;width:100%;padding:15px;border:none;border-radius:12px;background:#4A6EF0;color:#fff;font-weight:800;font-size:16px;cursor:pointer;box-shadow:0 12px 24px rgba(74,110,240,.3);">Quero entrar na lista</button>
+              <p style="font-size:11.5px;color:#aab1c1;text-align:center;margin:2px 0 0;line-height:1.5;">Ao enviar, você concorda em receber novidades sobre o lançamento do ERP.</p>
+            </form>
+          </div>
+        </sc-if>
+        <sc-if value="{{ wlSent }}" hint-placeholder-val="{{ false }}">
+          <div style="text-align:center;padding:30px 6px;">
+            <div style="width:64px;height:64px;border-radius:50%;background:#e7f6f3;color:#1f9e8f;display:flex;align-items:center;justify-content:center;font-size:30px;margin:0 auto 18px;">✓</div>
+            <h3 style="font-family:'Fredoka';font-weight:600;font-size:24px;margin:0 0 10px;">Você está na lista! 🎉</h3>
+            <p style="font-size:15px;color:#6b7285;line-height:1.6;margin:0;">Sua escola garantiu prioridade entre as primeiras {{ spotsTotal }}. A gente avisa assim que abrir vagas — com condições especiais de lançamento.</p>
+          </div>
+        </sc-if>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== TEACHER REFERRAL (P1-11) ===== -->
+  <section style="background:#fff;padding:56px 32px;border-top:1px solid #f2f4fa;">
+    <div style="max-width:920px;margin:0 auto;background:#f7f9ff;border:1px solid #eef1fb;border-radius:22px;padding:34px 38px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;">
+      <div>
+        <div style="display:inline-flex;align-items:center;gap:7px;background:#e7f6f3;color:#1f9e8f;font-weight:800;font-size:12px;padding:5px 12px;border-radius:999px;margin-bottom:14px;">✦ Para professores</div>
+        <h3 style="font-family:'Fredoka';font-weight:600;font-size:26px;line-height:1.15;letter-spacing:-.4px;margin:0 0 10px;">É professor e usa a Teachy? Indique sua escola para o ERP.</h3>
+        <p style="font-size:15px;color:#6b7285;line-height:1.6;margin:0;">Você já conhece a plataforma por dentro. Indique sua escola e ajude a levar o ERP para a sua secretaria e gestão.</p>
+      </div>
+      <div>
+        <sc-if value="{{ refNotSent }}" hint-placeholder-val="{{ true }}">
+          <form onSubmit="{{ onRefSubmit }}" style="display:flex;flex-direction:column;gap:12px;">
+            <input required="" value="{{ refEscola }}" onChange="{{ onRefEscola }}" placeholder="Nome da escola *" style="width:100%;padding:12px 14px;border:1.5px solid #e6eafc;border-radius:11px;font-size:14px;background:#fff;outline:none;">
+            <div style="display:flex;gap:12px;">
+              <input required="" value="{{ refCidade }}" onChange="{{ onRefCidade }}" placeholder="Cidade *" style="flex:1;min-width:0;padding:12px 14px;border:1.5px solid #e6eafc;border-radius:11px;font-size:14px;background:#fff;outline:none;">
+              <input value="{{ refContato }}" onChange="{{ onRefContato }}" placeholder="Contato do gestor (opcional)" style="flex:1;min-width:0;padding:12px 14px;border:1.5px solid #e6eafc;border-radius:11px;font-size:14px;background:#fff;outline:none;">
+            </div>
+            <button type="submit" style="padding:13px;border:none;border-radius:11px;background:#16192B;color:#fff;font-weight:800;font-size:15px;cursor:pointer;">Indicar minha escola</button>
+          </form>
+        </sc-if>
+        <sc-if value="{{ refSent }}" hint-placeholder-val="{{ false }}">
+          <div style="text-align:center;padding:18px 6px;background:#fff;border:1px solid #e6eafc;border-radius:14px;">
+            <div style="font-size:28px;margin-bottom:8px;">🙌</div>
+            <h4 style="font-family:'Fredoka';font-weight:600;font-size:19px;margin:0 0 6px;">Obrigado pela indicação!</h4>
+            <p style="font-size:13.5px;color:#6b7285;margin:0;line-height:1.5;">Nosso time vai entrar em contato com a escola indicada.</p>
+          </div>
+        </sc-if>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer style="background:#fafbfd;border-top:1px solid #eef0f6;padding:56px 32px 32px;">
+    <div style="max-width:1180px;margin:0 auto;">
+      <div style="display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px;padding-bottom:40px;">
+        <div>
+          <div style="display:flex;align-items:center;gap:9px;margin-bottom:16px;">
+            <div style="width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,#4A6EF0,#2FB6C4 55%,#7FC24A);display:flex;align-items:center;justify-content:center;color:#fff;font-family:'Fredoka';font-weight:600;font-size:17px;">T</div>
+            <span style="font-family:'Fredoka';font-weight:600;font-size:20px;">Teachy<span style="font-size:10px;vertical-align:super;color:#8B92A3;">®</span></span>
+          </div>
+          <p style="font-family:'Fredoka';font-weight:500;font-size:17px;line-height:1.3;color:#2b3244;margin:0 0 16px;max-width:280px;">Reinventamos a vida dos professores com inteligência artificial</p>
+          <div style="display:flex;gap:10px;">
+            <div style="width:34px;height:34px;border-radius:9px;background:#eef0f6;display:flex;align-items:center;justify-content:center;">📷</div>
+            <div style="width:34px;height:34px;border-radius:9px;background:#eef0f6;display:flex;align-items:center;justify-content:center;">in</div>
+            <div style="width:34px;height:34px;border-radius:9px;background:#eef0f6;display:flex;align-items:center;justify-content:center;">▶</div>
+          </div>
+        </div>
+        <div>
+          <div style="font-weight:800;font-size:13px;color:#16192B;margin-bottom:16px;">Públicos</div>
+          <div style="display:flex;flex-direction:column;gap:11px;font-size:14px;color:#6b7285;font-weight:600;"><span>Líderes escolares</span><span>Professores</span><span>Alunos</span><span>Famílias</span></div>
+        </div>
+        <div>
+          <div style="font-weight:800;font-size:13px;color:#16192B;margin-bottom:16px;">Soluções</div>
+          <div style="display:flex;flex-direction:column;gap:11px;font-size:14px;color:#6b7285;font-weight:600;"><span>Studio: Material Didático</span><span>Avaliação e correção</span><span>Planejamento integrado</span><span>Tutor de IA pedagógico</span><span>ERP escolar</span></div>
+        </div>
+        <div>
+          <div style="font-weight:800;font-size:13px;color:#16192B;margin-bottom:16px;">Recursos</div>
+          <div style="display:flex;flex-direction:column;gap:11px;font-size:14px;color:#6b7285;font-weight:600;"><span>O futuro da IA nas escolas</span><span>FAQ</span><span>Blog</span><span>Comunidade</span><span>Tutoriais</span></div>
+        </div>
+      </div>
+      <div style="border-top:1px solid #eef0f6;padding-top:22px;display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;">
+        <span style="font-size:13px;color:#8B92A3;">2026 · Todos os direitos reservados</span>
+        <div style="display:flex;gap:20px;font-size:13px;color:#6b7285;font-weight:600;"><span>Termos de uso</span><span>Aviso de Privacidade</span><span>Aviso de Cookies</span></div>
+      </div>
+    </div>
+  </footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{
+  &quot;spotsTotal&quot;: {&quot;editor&quot;:&quot;int&quot;,&quot;default&quot;:100,&quot;section&quot;:&quot;Escassez&quot;,&quot;min&quot;:10,&quot;max&quot;:500,&quot;tsType&quot;:&quot;number&quot;},
+  &quot;spotsFilled&quot;: {&quot;editor&quot;:&quot;int&quot;,&quot;default&quot;:63,&quot;section&quot;:&quot;Escassez&quot;,&quot;min&quot;:0,&quot;max&quot;:500,&quot;tsType&quot;:&quot;number&quot;},
+  &quot;professoresStat&quot;: {&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;Milhões&quot;,&quot;section&quot;:&quot;Prova social&quot;,&quot;tsType&quot;:&quot;string&quot;},
+  &quot;escolasStat&quot;: {&quot;editor&quot;:&quot;text&quot;,&quot;default&quot;:&quot;2.500+&quot;,&quot;section&quot;:&quot;Prova social&quot;,&quot;tsType&quot;:&quot;string&quot;}
+}">
+class Component extends DCLogic {
+  state = { filled: 0, wl:{nome:'',email:'',escola:''}, wlSent:false, ref:{escola:'',cidade:'',contato:''}, refSent:false };
+  componentDidMount(){
+    const target = this.props.spotsFilled ?? 63;
+    const dur = 1400, start = Date.now();
+    this._timer = setInterval(() => {
+      const p = Math.min(1, (Date.now() - start) / dur);
+      const e = 1 - Math.pow(1 - p, 3);
+      this.setState({ filled: Math.round(target * e) });
+      if (p >= 1) { this.setState({ filled: target }); clearInterval(this._timer); }
+    }, 40);
+  }
+  componentWillUnmount(){ if (this._timer) clearInterval(this._timer); }
+  setWl(k,v){ this.setState(s => ({ wl: { ...s.wl, [k]: v } })); }
+  setRef(k,v){ this.setState(s => ({ ref: { ...s.ref, [k]: v } })); }
+  renderVals(){
+    const total = this.props.spotsTotal ?? 100;
+    const filled = Math.min(this.state.filled, total);
+    const left = Math.max(0, total - filled);
+    const pct = Math.round((filled / total) * 100);
+    return {
+      spotsTotal: total,
+      spotsFilled: filled,
+      spotsLeft: left,
+      progressBarStyle: { width: pct + '%', height: '100%', borderRadius: '999px', background: 'linear-gradient(90deg,#4A6EF0,#2FB6C4)', transition: 'width .25s ease' },
+      profStat: this.props.professoresStat ?? 'Milhões',
+      escolasStat: this.props.escolasStat ?? '2.500+',
+      wlNome: this.state.wl.nome, wlEmail: this.state.wl.email, wlEscola: this.state.wl.escola,
+      wlSent: this.state.wlSent, wlNotSent: !this.state.wlSent,
+      onWlNome: e => this.setWl('nome', e.target.value),
+      onWlEmail: e => this.setWl('email', e.target.value),
+      onWlEscola: e => this.setWl('escola', e.target.value),
+      onWlSubmit: e => { e.preventDefault(); this.setState({ wlSent: true }); },
+      refEscola: this.state.ref.escola, refCidade: this.state.ref.cidade, refContato: this.state.ref.contato,
+      refSent: this.state.refSent, refNotSent: !this.state.refSent,
+      onRefEscola: e => this.setRef('escola', e.target.value),
+      onRefCidade: e => this.setRef('cidade', e.target.value),
+      onRefContato: e => this.setRef('contato', e.target.value),
+      onRefSubmit: e => { e.preventDefault(); this.setState({ refSent: true }); },
+    };
+  }
+}
+</script>
+</body>
+</html>
